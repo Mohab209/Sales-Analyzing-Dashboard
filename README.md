@@ -1,5 +1,7 @@
 # Sales Analyzing Dashboard
 
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square) ![Power Pivot](https://img.shields.io/badge/Power_Pivot-217346?style=flat-square)
+
 Diagnostic Excel dashboard on order delivery, cancellation causes and product revenue across cities and countries.
 
 ![Dashboard preview](images/dashboard.png)
@@ -35,3 +37,9 @@ Download the workbook and open it in Microsoft Excel (desktop). Slicers and the 
 ## Acknowledgment
 
 Thanks to **Eng. Ahmed Abd Elbaky** for his guidance in Excel dashboard building.
+
+---
+
+**Mohab Ahmed** · Junior Data Analyst | Data Analysis Instructor | PL-300
+
+[LinkedIn](https://www.linkedin.com/in/mohabhigazy) · [More projects](https://github.com/Mohab209)
